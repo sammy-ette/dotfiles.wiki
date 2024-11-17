@@ -1,4 +1,4 @@
-# Harmony (name pening)
+# Harmony (name pending)
 **Dated November 2023**
 
 ![](https://safe.saya.moe/EUrYqhOGizEz.png)
